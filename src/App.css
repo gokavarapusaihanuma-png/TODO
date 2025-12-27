@@ -1,0 +1,77 @@
+body {
+font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+"Lucida Sans", Arial, sans-serif;
+background-color:#457B9D;
+
+}
+h1{
+  text-align: center;
+    font-size: 32px;  
+  font-weight: 600;
+}
+.input-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.input-container>input{
+  height:35px;
+  width:300px;
+}
+.input-container > input:focus {
+  outline: none;                 
+  border: 2px solid #f4a261;     
+    font-size: 16px;   
+}
+
+.add{
+  height:40px;
+  width: 40px;
+  border-radius: 20px;
+  margin-top: 20px;
+  background-color: red;
+   font-size: 22px;   /* Makes + look bold and clickable */
+  font-weight: bold;
+}
+/* Center the task card */
+.tasks {
+  width: 500px;
+  margin: 30px auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  
+}
+
+.tasks p{
+   font-size: 16px; 
+}
+/* Actions (checkbox + delete) */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* SPACE between checkbox & button */
+}
+
+.delete{
+  background-color: rgb(218, 27, 27);
+  outline: none;
+  font-size: 14px;
+}
+.actions input[type="checkbox"] {
+  transform: scale(1.2); /* Makes checkbox more visible */
+}
+
+.todo-item {
+  background-color: #f1faee;
+  border-radius: 15px;
+  height: 60px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 20px;
+}
